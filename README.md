@@ -1,2 +1,2 @@
-# all codes of TISNet are coming soon.
+# TISNet are coming soon.
 
